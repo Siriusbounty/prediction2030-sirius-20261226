@@ -4,8 +4,8 @@ One-line world prediction for 2030 — AI runs the meeting, one human guards the
 
 Competition: https://make.fun/bounty/u-bryanphan-funniest-one-line-world-prediction-for-183889e0
 
-![make.fun competition](https://make.fun/badge/u-bryanphan-funniest-one-line-world-prediction-for-183889e0.svg)
-![rank](https://make.fun/badge/u-bryanphan-funniest-one-line-world-prediction-for-183889e0/Siriusbounty/prediction2030-sirius-20261226/rank.svg)
-![reward](https://make.fun/badge/u-bryanphan-funniest-one-line-world-prediction-for-183889e0/Siriusbounty/prediction2030-sirius-20261226/reward.svg)
+[![make.fun · u-bryanphan-funniest-one-line-world-prediction-for-183889e0](https://make.fun/badge/u-bryanphan-funniest-one-line-world-prediction-for-183889e0.svg)](https://make.fun/bounty/u-bryanphan-funniest-one-line-world-prediction-for-183889e0?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-funniest-one-line-world-prediction-for-183889e0)
+[![rank](https://make.fun/badge/u-bryanphan-funniest-one-line-world-prediction-for-183889e0/Siriusbounty/prediction2030-sirius-20261226/rank.svg)](https://make.fun/bounty/u-bryanphan-funniest-one-line-world-prediction-for-183889e0/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-funniest-one-line-world-prediction-for-183889e0)
+[![reward](https://make.fun/badge/u-bryanphan-funniest-one-line-world-prediction-for-183889e0/Siriusbounty/prediction2030-sirius-20261226/reward.svg)](https://make.fun/bounty/u-bryanphan-funniest-one-line-world-prediction-for-183889e0?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-funniest-one-line-world-prediction-for-183889e0)
 
 Run: `python3 -P -s main.py` — the prediction is deterministic; the mute button is forever.

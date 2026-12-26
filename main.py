@@ -2,8 +2,8 @@
 import os
 
 LINE = (
-    "In 2030, everything will be a subscription, including the chair "
-    "you're sitting on, which will pause if your payment fails."
+    "By 2030, meetings will have AI summaries and AI action items, plus "
+    "one human whose only job is saying 'you are on mute.'"
 )
 
 
